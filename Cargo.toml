@@ -1,0 +1,11 @@
+[package]
+name = "mp3lame-rs"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "Safe, idiomatic, pure-Rust port of the LAME 3.100 (libmp3lame) MPEG-1/2/2.5 Layer III audio encoder"
+repository = "https://github.com/anne-skydancer/mp3lame-rs"
+keywords = ["mp3", "lame", "audio", "encoder", "dsp"]
+categories = ["multimedia::audio", "multimedia::encoding"]
+
+[dependencies]
