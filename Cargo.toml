@@ -9,3 +9,6 @@ keywords = ["mp3", "lame", "audio", "encoder", "dsp"]
 categories = ["multimedia::audio", "multimedia::encoding"]
 
 [dependencies]
+
+[dev-dependencies]
+symphonia = { version = "0.6.1", default-features = false, features = ["mp3", "pcm"] }
